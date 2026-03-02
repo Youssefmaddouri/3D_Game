@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة 3D تفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hud">
+        <div>⭐ النقاط: <span id="score">0</span></div>
+        <div>❤️ الحياة: <span id="lives">3</span></div>
+        <div>🏆 المستوى: <span id="level">1</span></div>
+    </div>
+
+    <div id="scene">
+        <div id="world">
+            <div id="player">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face left"></div>
+                <div class="face right"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+
+            <div class="obstacle" id="obs1">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face left"></div>
+                <div class="face right"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+
+            <div class="obstacle" id="obs2">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face left"></div>
+                <div class="face right"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+
+            <div class="coin" id="coin1">⭐</div>
+            <div class="coin" id="coin2">⭐</div>
+            <div class="coin" id="coin3">⭐</div>
+        </div>
+    </div>
+
+    <div id="controls">
+        <div class="ctrl-row"><button class="ctrl-btn" id="btn-up">▲</button></div>
+        <div class="ctrl-row">
+            <button class="ctrl-btn" id="btn-left">◀</button>
+            <button class="ctrl-btn jump-btn" id="btn-jump">🚀</button>
+            <button class="ctrl-btn" id="btn-right">▶</button>
+        </div>
+        <div class="ctrl-row"><button class="ctrl-btn" id="btn-down">▼</button></div>
+    </div>
+
+    <div id="overlay" class="hidden">
+        <div id="overlay-box">
+            <h2 id="overlay-title"></h2>
+            <p id="overlay-text"></p>
+            <button onclick="restartGame()">🔄 إعادة اللعب</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
